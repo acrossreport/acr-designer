@@ -19,35 +19,27 @@ ACR Designer は、ACR(AcrossReport)の帳票定義(JSON)を作成・編集す�
 |---|---|
 | Windows x64 | 対応 |
 | Windows ARM64 | 対応 |
-| macOS(Apple Silicon) | 対応 |
-| macOS(Intel) | 対応 |
-| Linux x64 | 対応 |
-| Linux ARM64 | 対応 |
+| macOS(Apple Silicon) | 現在は配布していません |
+| macOS(Intel) | 現在は配布していません |
+| Linux x64 | 現在は配布していません |
+| Linux ARM64 | 現在は配布していません |
 
 - 対応する Windows のバージョン:Windows 11
 - .NET ランタイムを同梱しているため、別途インストールは不要です
-- macOS 版は Developer ID で署名し、Apple の notarize 済みです
 
 ## ダウンロード
 
 [Releases](https://github.com/acrossreport/acr-designer/releases) から、お使いの OS 用のファイルをダウンロードしてください。
 
 - Windows x64:`AcrossReportDesigner-v0.1.3-win-x64.zip`(サンプルのテンプレート・データ付き)
-- Windows ARM64:`AcrossReportDesigner-v0.1.2-win-arm64.zip`(サンプルのテンプレート・データ付き)
-- macOS(Apple Silicon):`AcrossReportDesigner-v0.1.2-osx-arm64.zip`
-- macOS(Intel):`AcrossReportDesigner-v0.1.2-osx-x64.zip`
-- Linux x64:`AcrossReportDesigner-v0.1.2-linux-x64.zip`
-- Linux ARM64:`AcrossReportDesigner-v0.1.2-linux-arm64.zip`(サンプルのテンプレート・データ付き)
-
-> **macOS についての補足:** 設定・テンプレート・データ・出力は `~/Desktop/AcrossReportDesigner` に保存されます。macOS 版にはまだサンプルファイルは含まれていません。
-> **Linux についての補足:** Linux x64 版にはまだサンプルファイルは含まれていません。Linux ARM64 版には含まれています。
+- Windows ARM64:`AcrossReportDesigner-v0.1.3-win-arm64.zip`(サンプルのテンプレート・データ付き)
 
 ## インストールと起動
 
 1. ダウンロードした zip を任意のフォルダに展開します
-2. Windows:展開したフォルダの中の `AcrossReportDesigner.exe` を実行します。macOS/Linux:`./AcrossReportDesigner` を実行します(Linux では事前に `chmod +x AcrossReportDesigner` が必要な場合があります)
+2. Windows:展開したフォルダの中の `AcrossReportDesigner.exe` を実行します。
 
-初回起動時に、出力先の `Output` フォルダ(`PDF`・`PNG`・`html`)などが実行ファイルと同じ場所に自動で作られます(macOS のみ `~/Desktop/AcrossReportDesigner` 以下になります)。
+初回起動時に、出力先の `Output` フォルダ(`PDF`・`PNG`・`html`)などが実行ファイルと同じ場所に自動で作られます。
 
 ## 使い方
 

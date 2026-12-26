@@ -19,35 +19,27 @@ ACR Designer est une application de bureau permettant de créer et de modifier d
 |---|---|
 | Windows x64 | Pris en charge |
 | Windows ARM64 | Pris en charge |
-| macOS (Apple Silicon) | Pris en charge |
-| macOS (Intel) | Pris en charge |
-| Linux x64 | Pris en charge |
-| Linux ARM64 | Pris en charge |
+| macOS (Apple Silicon) | Non distribué actuellement |
+| macOS (Intel) | Non distribué actuellement |
+| Linux x64 | Non distribué actuellement |
+| Linux ARM64 | Non distribué actuellement |
 
 - Versions de Windows prises en charge : Windows 11
 - Le runtime .NET est inclus ; aucune installation séparée n'est nécessaire
-- Les versions macOS sont signées avec un Developer ID et notariées par Apple
 
 ## Téléchargement
 
 Téléchargez le fichier correspondant à votre OS depuis les [Releases](https://github.com/acrossreport/acr-designer/releases).
 
 - Windows x64 : `AcrossReportDesigner-v0.1.3-win-x64.zip` (modèles et données d'exemple inclus)
-- Windows ARM64 : `AcrossReportDesigner-v0.1.2-win-arm64.zip` (modèles et données d'exemple inclus)
-- macOS (Apple Silicon) : `AcrossReportDesigner-v0.1.2-osx-arm64.zip`
-- macOS (Intel) : `AcrossReportDesigner-v0.1.2-osx-x64.zip`
-- Linux x64 : `AcrossReportDesigner-v0.1.2-linux-x64.zip`
-- Linux ARM64 : `AcrossReportDesigner-v0.1.2-linux-arm64.zip` (modèles et données d'exemple inclus)
-
-> **Remarque (macOS) :** les paramètres, modèles, données et sorties sont enregistrés dans `~/Desktop/AcrossReportDesigner`. La version macOS n'inclut pas encore les fichiers d'exemple.
-> **Remarque (Linux) :** la version Linux x64 n'inclut pas encore les fichiers d'exemple. La version Linux ARM64 les inclut.
+- Windows ARM64 : `AcrossReportDesigner-v0.1.3-win-arm64.zip` (modèles et données d'exemple inclus)
 
 ## Installation et lancement
 
 1. Extrayez le fichier zip téléchargé dans le dossier de votre choix
-2. Windows : lancez `AcrossReportDesigner.exe` dans le dossier extrait. macOS/Linux : lancez `./AcrossReportDesigner` (sous Linux, il peut être nécessaire d'exécuter d'abord `chmod +x AcrossReportDesigner`)
+2. Windows : lancez `AcrossReportDesigner.exe` dans le dossier extrait.
 
-Au premier lancement, le dossier `Output` (`PDF`, `PNG`, `html`) et d'autres dossiers sont créés automatiquement à côté de l'exécutable (sous macOS uniquement, dans `~/Desktop/AcrossReportDesigner`).
+Au premier lancement, le dossier `Output` (`PDF`, `PNG`, `html`) et d'autres dossiers sont créés automatiquement à côté de l'exécutable.
 
 ## Utilisation
 
