@@ -22,7 +22,7 @@ ACR Designer は、ACR(AcrossReport)の帳票定義(JSON)を作成・編集す�
 | macOS(Apple Silicon) | 現在は配布していません |
 | macOS(Intel) | 現在は配布していません |
 | Linux x64 | 現在は配布していません |
-| Linux ARM64 | 現在は配布していません |
+| Linux ARM64 | 対応 |
 
 - 対応する Windows のバージョン:Windows 11
 - .NET ランタイムを同梱しているため、別途インストールは不要です
@@ -33,11 +33,12 @@ ACR Designer は、ACR(AcrossReport)の帳票定義(JSON)を作成・編集す�
 
 - Windows x64:`AcrossReportDesigner-v0.1.3-win-x64.zip`(サンプルのテンプレート・データ付き)
 - Windows ARM64:`AcrossReportDesigner-v0.1.3-win-arm64.zip`(サンプルのテンプレート・データ付き)
+- Linux ARM64:`AcrossReportDesigner-v0.1.3-linux-arm64.zip`(サンプルのテンプレート・データ付き)
 
 ## インストールと起動
 
 1. ダウンロードした zip を任意のフォルダに展開します
-2. Windows:展開したフォルダの中の `AcrossReportDesigner.exe` を実行します。
+2. Windows:展開したフォルダの中の `AcrossReportDesigner.exe` を実行します。Linux:`chmod +x AcrossReportDesigner` のあと `./AcrossReportDesigner` を実行します。
 
 初回起動時に、出力先の `Output` フォルダ(`PDF`・`PNG`・`html`)などが実行ファイルと同じ場所に自動で作られます。
 
