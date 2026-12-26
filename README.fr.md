@@ -19,12 +19,13 @@ ACR Designer est une application de bureau permettant de créer et de modifier d
 |---|---|
 | Windows x64 | Pris en charge |
 | Windows ARM64 | Pris en charge |
-| macOS (Apple Silicon) | Non distribué actuellement |
-| macOS (Intel) | Non distribué actuellement |
+| macOS (Apple Silicon) | Pris en charge |
+| macOS (Intel) | Pris en charge |
 | Linux x64 | Pris en charge |
 | Linux ARM64 | Pris en charge |
 
 - Versions de Windows prises en charge : Windows 11
+- macOS 14 ou version ultérieure (signé et notarisé)
 - Le runtime .NET est inclus ; aucune installation séparée n'est nécessaire
 
 ## Téléchargement
@@ -33,15 +34,19 @@ Téléchargez le fichier correspondant à votre OS depuis les [Releases](https:/
 
 - Windows x64 : `AcrossReportDesigner-v0.1.3-win-x64.zip` (modèles et données d'exemple inclus)
 - Windows ARM64 : `AcrossReportDesigner-v0.1.3-win-arm64.zip` (modèles et données d'exemple inclus)
+- macOS (Apple Silicon) : `AcrossReportDesigner-v0.1.3-macos-arm64.zip` (modèles et données d'exemple inclus)
+- macOS (Intel) : `AcrossReportDesigner-v0.1.3-macos-x64.zip` (modèles et données d'exemple inclus)
 - Linux x64 : `AcrossReportDesigner-v0.1.3-linux-x64.zip` (modèles et données d'exemple inclus)
 - Linux ARM64 : `AcrossReportDesigner-v0.1.3-linux-arm64.zip` (modèles et données d'exemple inclus)
 
 ## Installation et lancement
 
 1. Extrayez le fichier zip téléchargé dans le dossier de votre choix
-2. Windows : lancez `AcrossReportDesigner.exe` dans le dossier extrait. Linux : lancez `chmod +x AcrossReportDesigner`, puis `./AcrossReportDesigner`.
+2. Windows : lancez `AcrossReportDesigner.exe` dans le dossier extrait. Linux : lancez `chmod +x AcrossReportDesigner`, puis `./AcrossReportDesigner`. macOS : double-cliquez sur `AcrossReportDesigner.app`.
 
 Au premier lancement, le dossier `Output` (`PDF`, `PNG`, `html`) et d'autres dossiers sont créés automatiquement à côté de l'exécutable.
+
+Sous macOS, ces dossiers ainsi que les modèles et données d'exemple sont créés dans le dossier `AcrossReportDesigner` du Bureau. Les fichiers existants ne sont pas écrasés. Autorisez l'accès au Bureau si macOS le demande.
 
 ## Utilisation
 

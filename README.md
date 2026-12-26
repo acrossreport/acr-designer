@@ -19,12 +19,13 @@ ACR Designer is a desktop application for creating and editing ACR (AcrossReport
 |---|---|
 | Windows x64 | Supported |
 | Windows ARM64 | Supported |
-| macOS (Apple Silicon) | Not currently distributed |
-| macOS (Intel) | Not currently distributed |
+| macOS (Apple Silicon) | Supported |
+| macOS (Intel) | Supported |
 | Linux x64 | Supported |
 | Linux ARM64 | Supported |
 
 - Supported Windows versions: Windows 11
+- macOS 14 or later (signed and notarized)
 - The .NET runtime is included, so no separate installation is required
 
 ## Download
@@ -33,15 +34,19 @@ Download the file for your OS from [Releases](https://github.com/acrossreport/ac
 
 - Windows x64: `AcrossReportDesigner-v0.1.3-win-x64.zip` (sample templates and data included)
 - Windows ARM64: `AcrossReportDesigner-v0.1.3-win-arm64.zip` (sample templates and data included)
+- macOS (Apple Silicon): `AcrossReportDesigner-v0.1.3-macos-arm64.zip` (sample templates and data included)
+- macOS (Intel): `AcrossReportDesigner-v0.1.3-macos-x64.zip` (sample templates and data included)
 - Linux x64: `AcrossReportDesigner-v0.1.3-linux-x64.zip` (sample templates and data included)
 - Linux ARM64: `AcrossReportDesigner-v0.1.3-linux-arm64.zip` (sample templates and data included)
 
 ## Installation and Launch
 
 1. Extract the downloaded zip to any folder
-2. Windows: run `AcrossReportDesigner.exe` in the extracted folder. Linux: run `chmod +x AcrossReportDesigner`, then `./AcrossReportDesigner`.
+2. Windows: run `AcrossReportDesigner.exe` in the extracted folder. Linux: run `chmod +x AcrossReportDesigner`, then `./AcrossReportDesigner`. macOS: double-click `AcrossReportDesigner.app`.
 
 On first launch, the `Output` folder (`PDF`, `PNG`, `html`) and other folders are created automatically next to the executable.
+
+On macOS, these folders and the sample templates and data are created in `AcrossReportDesigner` on your Desktop. Existing files are not overwritten. Allow access to the Desktop when macOS asks.
 
 ## Usage
 
