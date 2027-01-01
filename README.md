@@ -58,6 +58,10 @@ On macOS, these folders and the sample templates and data are created in `Across
 4. Output to PDF, PNG, or HTML (the `Output` folder next to the exe)
 5. Save the template as JSON
 
+## About Fonts
+
+Report definitions specify fonts by name. If a different font is used (for example, when the specified font is not installed and another one is substituted), character widths change, so text may wrap or shift. This is expected. In that case, open the definition in ACR Designer and adjust the width of the box or the font size.
+
 ## About Output
 
 PDF and PNG output is free of charge and free of any watermark.

@@ -58,6 +58,10 @@ Sous macOS, ces dossiers ainsi que les modèles et données d'exemple sont cré�
 4. Exportez en PDF, PNG ou HTML (dossier `Output` à côté de l'exe)
 5. Enregistrez le modèle en JSON
 
+## À propos des polices
+
+Les définitions de rapports désignent les polices par leur nom. Si une autre police est utilisée (par exemple, quand la police indiquée n'est pas installée et qu'une autre la remplace), la largeur des caractères change : le texte peut passer à la ligne ou se décaler. C'est un comportement normal. Dans ce cas, ouvrez la définition dans ACR Designer et ajustez la largeur de la zone ou la taille de la police.
+
 ## À propos de l'export
 
 Les exports PDF et PNG sont gratuits et sans filigrane.
