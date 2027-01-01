@@ -34,12 +34,12 @@ ACR Designer は、ACR(AcrossReport)の帳票定義(JSON)を作成・編集す�
 
 - Windows x64:`AcrossReportDesigner-v0.1.5-win-x64.zip`(サンプルのテンプレート・データ付き)
 - Windows ARM64:`AcrossReportDesigner-v0.1.5-win-arm64.zip`(サンプルのテンプレート・データ付き)
-- macOS(Apple Silicon):`AcrossReportDesigner-v0.1.3-macos-arm64.zip`(サンプルのテンプレート・データ付き)
-- macOS(Intel):`AcrossReportDesigner-v0.1.3-macos-x64.zip`(サンプルのテンプレート・データ付き)
+- macOS(Apple Silicon):`AcrossReportDesigner-v0.1.5-macos-arm64.zip`(サンプルのテンプレート・データ付き)
+- macOS(Intel):`AcrossReportDesigner-v0.1.5-macos-x64.zip`(サンプルのテンプレート・データ付き)
 - Linux x64:`AcrossReportDesigner-v0.1.5-linux-x64.zip`(サンプルのテンプレート・データ付き)
 - Linux ARM64:`AcrossReportDesigner-v0.1.5-linux-arm64.zip`(サンプルのテンプレート・データ付き)
 
-Windows と Linux は v0.1.5 です。macOS は署名・公証済みの [v0.1.3](https://github.com/acrossreport/acr-designer/releases/tag/v0.1.3) のままです。v0.1.3 は複数ページの定義に対応しておらず、v0.1.4 で直したバーコードの不具合(CODE128、NW-7、UPC-E、UPC-A、固定値のバーコード)があります。
+すべての OS が v0.1.5 です。
 
 ## インストールと起動
 

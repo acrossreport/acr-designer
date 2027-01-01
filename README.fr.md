@@ -34,12 +34,12 @@ Téléchargez le fichier correspondant à votre OS depuis les [Releases](https:/
 
 - Windows x64 : `AcrossReportDesigner-v0.1.5-win-x64.zip` (modèles et données d'exemple inclus)
 - Windows ARM64 : `AcrossReportDesigner-v0.1.5-win-arm64.zip` (modèles et données d'exemple inclus)
-- macOS (Apple Silicon) : `AcrossReportDesigner-v0.1.3-macos-arm64.zip` (modèles et données d'exemple inclus)
-- macOS (Intel) : `AcrossReportDesigner-v0.1.3-macos-x64.zip` (modèles et données d'exemple inclus)
+- macOS (Apple Silicon) : `AcrossReportDesigner-v0.1.5-macos-arm64.zip` (modèles et données d'exemple inclus)
+- macOS (Intel) : `AcrossReportDesigner-v0.1.5-macos-x64.zip` (modèles et données d'exemple inclus)
 - Linux x64 : `AcrossReportDesigner-v0.1.5-linux-x64.zip` (modèles et données d'exemple inclus)
 - Linux ARM64 : `AcrossReportDesigner-v0.1.5-linux-arm64.zip` (modèles et données d'exemple inclus)
 
-Windows et Linux sont en v0.1.5. macOS reste en [v0.1.3](https://github.com/acrossreport/acr-designer/releases/tag/v0.1.3), signée et notariée, mais qui ne gère pas les définitions de plusieurs pages et présente des problèmes de codes-barres corrigés dans la v0.1.4 (CODE128, NW-7, UPC-E, UPC-A et codes-barres à valeur fixe).
+Toutes les plateformes sont en v0.1.5.
 
 ## Installation et lancement
 
