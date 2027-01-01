@@ -50,6 +50,14 @@ ACR Designer は、ACR(AcrossReport)の帳票定義(JSON)を作成・編集す�
 
 macOS では、これらのフォルダとサンプルのテンプレート・データが、デスクトップの `AcrossReportDesigner` フォルダに作られます。既存のファイルは上書きしません。デスクトップへのアクセスを確認されたら、許可してください。
 
+### WSL で使う場合
+
+WSL の Ubuntu では、ファイル選択の画面がマウスやキーボードに反応しないことがあります。その場合は、次のように起動してください。
+
+```bash
+DBUS_SESSION_BUS_ADDRESS=disabled: ./AcrossReportDesigner
+```
+
 ## 使い方
 
 1. 新規作成でセクション型または Free Canvas を選ぶか、既存のテンプレート(JSON)を開きます

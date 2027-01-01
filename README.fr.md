@@ -50,6 +50,14 @@ Au premier lancement, le dossier `Output` (`PDF`, `PNG`, `html`) et d'autres dos
 
 Sous macOS, ces dossiers ainsi que les modèles et données d'exemple sont créés dans le dossier `AcrossReportDesigner` du Bureau. Les fichiers existants ne sont pas écrasés. Autorisez l'accès au Bureau si macOS le demande.
 
+### Avec WSL
+
+Sous Ubuntu avec WSL, la boîte de dialogue de sélection de fichiers peut ne pas réagir à la souris ni au clavier. Dans ce cas, lancez l'application ainsi :
+
+```bash
+DBUS_SESSION_BUS_ADDRESS=disabled: ./AcrossReportDesigner
+```
+
 ## Utilisation
 
 1. Créez un nouveau rapport (Section ou Free Canvas) ou ouvrez un modèle existant (JSON)

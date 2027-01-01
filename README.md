@@ -50,6 +50,14 @@ On first launch, the `Output` folder (`PDF`, `PNG`, `html`) and other folders ar
 
 On macOS, these folders and the sample templates and data are created in `AcrossReportDesigner` on your Desktop. Existing files are not overwritten. Allow access to the Desktop when macOS asks.
 
+### When using WSL
+
+On Ubuntu under WSL, the file selection dialog may not respond to the mouse or keyboard. In that case, start the app as follows:
+
+```bash
+DBUS_SESSION_BUS_ADDRESS=disabled: ./AcrossReportDesigner
+```
+
 ## Usage
 
 1. Create a new report (Section or Free Canvas) or open an existing template (JSON)
